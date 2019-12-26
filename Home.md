@@ -1,4 +1,4 @@
 Welcome to the zhongyuanzhao.github.io wiki!
 
-- This page is created by Jekyll theme https://github.com/academicpages/academicpages.github.io
-- Alternative: Hugo theme for academic https://alshedivat.github.io/al-folio/
+- Current: Jekyll academic theme https://academicpages.github.io
+- Alternative: Hugo Academic theme https://alshedivat.github.io/al-folio/ , which can be deployed through [Netlify](https://www.netlify.com/)
